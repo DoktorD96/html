@@ -1,7 +1,3 @@
----
-
-
----
 
 <h1 id="domaći-zadatatak">Domaći zadatatak</h1>
 <h1 id="dz-1-kalkulator">DZ-1 Kalkulator</h1>
